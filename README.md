@@ -5,7 +5,7 @@ Built a small enterprise-style Active Directory environment using Windows Server
 
 ## Lab Environment
 - Windows Server 2022 – Active Directory Domain Services
-- Windows 11 – Domain-joined client
+- Windows 11 Home – SMB client using domain credentials
 - VMware Workstation
 - PowerShell
 - NTFS permissions and Access Control Lists (ACLs)
