@@ -53,6 +53,12 @@ Built a small enterprise-style Active Directory environment using Windows Server
 
 Screenshots documenting the domain setup, organizational units, security groups, user accounts, folder permissions, and access testing are available in the `screenshots/` directory.
 
+- [01 – Domain and OU Setup](screenshots/01-domain-and-ou-setup/)
+- [02 – Security Groups](screenshots/02-security-groups/)
+- [03 – User Accounts](screenshots/03-user-accounts/)
+- [04 – Folder Permissions](screenshots/04-folder-permissions/)
+- [05 – Access Testing](screenshots/05-access-testing/)
+
 ## Outcome
 
 Successfully configured and tested a department-based access control environment using Active Directory security groups, NTFS permissions, and SMB file sharing. This project demonstrates practical experience with Windows Server administration, identity and access management, and access control.
